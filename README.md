@@ -38,13 +38,17 @@
 
 ## `01` — Sobre mim
 
-Olá! Sou **Matheus Silva**, estudante de **Tecnologia em Processos Gerenciais**, interessado na conexão entre gestão, tecnologia e dados.
+Sou um profissional com experiência multidisciplinar nas áreas de operações, qualidade, gestão de processos e análise de dados, com uma trajetória que combina visão operacional, pensamento analítico e tecnologia.
 
-Utilizo este espaço para organizar meus estudos, registrar minha evolução e desenvolver projetos relacionados às ferramentas que venho explorando.
+Ao longo da minha experiência em operações de telecomunicações corporativas, desenvolvi uma atuação orientada a indicadores de desempenho, acompanhamento de SLAs, análise de desvios e identificação de oportunidades de melhoria. Também atuei como ponto focal e líder eventual, contribuindo para o acompanhamento de resultados, suporte às equipes e implementação de ações corretivas.
 
-Atualmente, minhas tecnologias de interesse incluem **Python, SQL, Jupyter e Figma**.
+Paralelamente, venho direcionando minha experiência para Análise de Dados e Business Intelligence, aplicando ferramentas como Excel e Python na extração, organização, tratamento e interpretação de dados. Na Agência Júnior da UniFECAF, participei de projetos de análise e planejamento estratégico, desenvolvendo relatórios de desempenho que contribuíram para um crescimento de 40% no engajamento em seis meses.
 
-Acredito no aprendizado construído na prática: estudar, experimentar, documentar e evoluir a cada projeto.
+Sou formado em Biblioteconomia e atualmente curso Tecnologia em Processos Gerenciais, formação que complementa minha capacidade de organizar informações, compreender contextos organizacionais e transformar dados em conhecimento aplicável.
+
+Tenho interesse em desenvolver soluções orientadas por dados, construir análises que apoiem a tomada de decisão e conectar tecnologia, indicadores e processos de negócio.
+
+Áreas de interesse: Análise de Dados • Business Intelligence • Inteligência de Negócios • Processos • Indicadores de Desempenho.
 
 ---
 
